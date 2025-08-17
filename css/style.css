@@ -1,0 +1,28 @@
+/*reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*container*/
+.container {
+    width: 100%;
+    margin: 0 auto;
+    background-color: rgb(242, 243, 243);
+    height: 750px;
+}
+
+/*header*/
+.header-logo {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 6px;
+}
+
+.header-logo span {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
