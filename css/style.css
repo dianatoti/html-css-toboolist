@@ -5,24 +5,69 @@
     box-sizing: border-box;
 }
 
+.body {
+    background-color: rgb(242, 243, 243);
+}
+
 /*container*/
 .container {
     width: 100%;
     margin: 0 auto;
-    background-color: rgb(242, 243, 243);
-    height: 750px;
 }
 
 /*header*/
 .header-logo {
-    background-color: white;
+    background-color: rgb(255, 255, 255);
     display: flex;
     align-items: center;
     padding: 10px 20px;
     gap: 6px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .header-logo span {
     font-size: 30px;
-    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*box*/
+.main {
+    background-color: rgb(233, 233, 233);
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.box {
+    background-color: white;
+    width: 70%;
+    margin: 30px auto;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/*buttons*/
+.buttons {
+    padding: 15px 20px;
+    border-bottom: 1px solid rgb(224, 224, 224);
+}
+
+.btn-blue {
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    margin-right: 8px;
+    background-color: rgb(53, 166, 236);
+    color: white;
+}
+
+.btn-white {
+    background-color: white;
+    color: rgb(223, 223, 223);
+    font-size: 14px;
+    border-radius: 6px;
+    padding: 6px 14px;
+    border-color: rgb(223, 223, 223);
+    border: 1px solid
 }
