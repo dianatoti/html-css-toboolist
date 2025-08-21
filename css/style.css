@@ -75,14 +75,89 @@
 /*box list*/
 .box-list {
     background-color: white;
-    padding: 6px 14px;
-    list-style: none;
-    padding-left: 0;
+    padding: 30px 40px;
     width: 70%;
-    margin: 30px auto;
-    border-radius: 6px;
-    overflow: hidden;
+    margin: 1px auto 40px;
     margin-top: -30px;
+    height: auto;
+    min-height: 200px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 /*list*/
+
+.list h3 {
+    margin: 20px 0 10px 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(51, 51, 51);
+}
+
+.list ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list li {
+    margin: 10px 0;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/*done e cross*/
+.done {
+    color: rgb(0, 151, 0);
+    font-weight: bold;
+}
+
+.cross {
+    color: red;
+    font-weight: bold;
+}
+
+/*tag*/
+.tag {
+    padding: 50px 60px;
+    border-radius: 12px;
+    color: white;
+    margin-left: 8px;
+}
+
+.editorial {
+    background-color: #4da6ff;
+    border-radius: 12px;
+    padding: 6px;
+    color: white;
+}
+.goals {
+    background-color: #a64dff;
+    border-radius: 12px;
+    padding: 6px;
+    color: white;
+}
+.recruiting {
+    background-color: #4dc9b3;
+    border-radius: 12px;
+    padding: 6px;
+    color: white;
+}
+.mobile {
+    background-color: #ff9933;
+        border-radius: 12px;
+    padding: 6px;
+    color: white;
+}
+.website {
+    background-color: #e66eb3;
+        border-radius: 12px;
+    padding: 6px;
+    color: white;
+}
+.sales {
+    background-color: #a6c34d;
+        border-radius: 12px;
+    padding: 6px;
+    color: white;
+}
