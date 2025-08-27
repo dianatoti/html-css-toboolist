@@ -110,11 +110,21 @@
 .done {
     color: rgb(0, 151, 0);
     font-weight: bold;
+    border: 1px solid;
+    border-radius: 60%;
+    width: 20px;
+    height: 20px;
+    text-align: center;
 }
 
 .cross {
     color: red;
     font-weight: bold;
+    border: 1px solid;
+    border-radius: 60%;
+    width: 20px;
+    height: 20px;
+    text-align: center;
 }
 
 /*tag*/
@@ -131,33 +141,38 @@
     padding: 6px;
     color: white;
 }
+
 .goals {
     background-color: #a64dff;
     border-radius: 12px;
     padding: 6px;
     color: white;
 }
+
 .recruiting {
     background-color: #4dc9b3;
     border-radius: 12px;
     padding: 6px;
     color: white;
 }
+
 .mobile {
     background-color: #ff9933;
-        border-radius: 12px;
+    border-radius: 12px;
     padding: 6px;
     color: white;
 }
+
 .website {
     background-color: #e66eb3;
-        border-radius: 12px;
+    border-radius: 12px;
     padding: 6px;
     color: white;
 }
+
 .sales {
     background-color: #a6c34d;
-        border-radius: 12px;
+    border-radius: 12px;
     padding: 6px;
     color: white;
 }
